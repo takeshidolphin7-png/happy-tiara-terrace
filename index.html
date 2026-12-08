@@ -1,65 +1,673 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Happy Tiara 東京テラス | 出会いから、運命へ。</title><style>
-:root{--gold:#b89a62;--ink:#342b29;--cream:#faf6ef}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Yu Mincho','Hiragino Mincho ProN',serif}a{color:inherit;text-decoration:none}header{display:flex;align-items:center;justify-content:space-between;padding:22px 6%;background:#fffdf8;gap:20px} .logo{font:italic 34px Georgia;color:#92713d}.logo small{display:block;font:10px sans-serif;letter-spacing:4px}nav{display:flex;gap:24px;font-size:13px;align-items:center}.btn{display:inline-block;padding:15px 26px;background:linear-gradient(115deg,#a88a51,#e1c99b,#b39660);color:#292018;font:600 14px sans-serif;border-radius:3px}.hero{min-height:650px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(25,17,19,.96),rgba(25,17,19,.76) 35%,rgba(25,17,19,.08) 85%),url('bar-couple.jpg') center 42%/cover;color:#fff8eb}.hero-copy{position:relative;z-index:2;padding:75px 8%;max-width:750px}.eyebrow{font:12px Georgia;letter-spacing:4px;color:#b89a62}.hero h1{font-weight:400;font-size:clamp(38px,5vw,68px);line-height:1.5;margin:25px 0}.hero p{line-height:2.3}.hero .btn{margin:15px 12px 0 0}.outline{background:transparent;border:1px solid #d6bd8c;color:#fff4dc}.spark{position:absolute;color:#ffe4ac;animation:twinkle 4s infinite alternate;pointer-events:none;text-shadow:0 0 15px #ffe5a8}@keyframes twinkle{0%{opacity:.12;transform:scale(.6)}100%{opacity:.9;transform:scale(1.15)}}section{padding:75px 6%}.wrap{max-width:1150px;margin:auto}.heading{text-align:center;margin-bottom:38px}h2{font-size:clamp(25px,3vw,39px);font-weight:400;letter-spacing:2px;margin:15px 0}.heading:after{content:'';display:block;width:60px;height:1px;background:var(--gold);margin:24px auto}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:#fffdf8;border:1px solid #dfd1b8;padding:30px;box-shadow:0 10px 35px #6e55330b}.card h3{font:italic 29px Georgia;color:#987a45}.card p{line-height:1.9;font-size:15px}.match{background:#292125;color:#fff5e6;border-color:#b89a62}.match h3{color:#e2c894}.campaign{background:linear-gradient(120deg,#f8f0e2,#fffdf8)}.split{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.split img,.event img{width:100%;height:auto;display:block}.big{font:clamp(55px,8vw,100px) Georgia;color:#a2824c}.note{font-size:12px;line-height:1.8}.events{display:grid;grid-template-columns:1fr 1fr;gap:30px}.event{background:white;border:1px solid #e5d9c5;padding:15px}.event h3{font-weight:400;font-size:23px}.contact{text-align:center;background:#292125;color:#fff6e7}.contact a{margin:8px}footer{text-align:center;padding:30px;font-size:12px}.mobile{display:none}@media(max-width:700px){header{padding:15px 5%}nav a:not(.btn){display:none}.logo{font-size:26px}.hero{min-height:620px;background-position:60% center}.hero-copy{padding:55px 6%}.cards,.split,.events{grid-template-columns:1fr}section{padding:48px 5%}.mobile{display:block;position:fixed;bottom:0;left:0;right:0;z-index:5;background:#292125;color:#f5dfb6;text-align:center;padding:14px;font:14px sans-serif}footer{padding-bottom:75px}}@media(prefers-reduced-motion:reduce){.spark{animation:none}}
 
-:root{
-  --gold:#d6bd87;
-  --ink:#f4e5c3;
-  --cream:#0b0b0d;
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Tiara 東京テラス | 出会いから、運命へ。</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,500&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --gold:#d8b879;
+  --light:#fff0ce;
+  --black:#080808;
 }
-body{
-  background:#0b0b0d!important;
-  color:#eee5d5!important;
+* {box-sizing:border-box;}
+html {scroll-behavior:smooth;}
+body {
+  margin:0;
+  background:#080808;
+  color:#f3e9d8;
+  font-family:'Noto Serif JP',serif;
+  line-height:1.9;
 }
-header,footer,section{
-  background-color:#0b0b0d!important;
-  color:#eee5d5;
+a {color:inherit;text-decoration:none;}
+img {max-width:100%;display:block;}
+header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:16px 5%;
+  background:#080808;
+  border-bottom:1px solid #a68a50;
 }
-h1,h2,h3,.logo,.eyebrow{
-  color:#e5cc96!important;
+.logo {
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  font-size:32px;
+  color:var(--gold);
+  line-height:1.2;
 }
-header{
-  border-bottom:1px solid #80683e;
+.logo small {
+  display:block;
+  font-size:10px;
+  letter-spacing:5px;
+  text-align:center;
 }
-.btn{
-  background:linear-gradient(115deg,#92713e,#f4e5c3,#c6a568,#92713e)!important;
-  background-size:250% 100%!important;
-  color:#17120b!important;
-  border:1px solid #d6bd87!important;
-  box-shadow:0 4px 20px #d6bd8725;
+nav {
+  display:flex;
+  gap:25px;
+  align-items:center;
+  font-size:13px;
+}
+.btn {
+  display:inline-block;
+  padding:14px 28px;
+  border:1px solid #e4c68b;
+  border-radius:4px;
+  color:#21180d;
+  background:linear-gradient(110deg,#997132,#e3c58a,#fff0ce,#c09a54,#997132);
+  background-size:300% 100%;
   animation:goldshine 7s infinite;
+  font-weight:600;
+  font-size:14px;
+  text-align:center;
+  box-shadow:0 0 20px #cda65b30;
+  transition:transform .3s;
 }
-@keyframes goldshine{
-  0%,100%{background-position:0% 50%}
-  50%{background-position:100% 50%}
+.btn:hover {
+  transform:translateY(-3px);
+  box-shadow:0 0 25px #d8b87970;
 }
-article,.card{
-  background:#141416!important;
-  color:#eee5d5!important;
-  border:1px solid #80683e!important;
-  box-shadow:0 8px 30px #0006;
+.outline {
+  background:#0a0806b0;
+  color:#f6dfb0;
 }
-.hero{
+@keyframes goldshine {
+  0%,100% {background-position:0% 50%;}
+  50% {background-position:100% 50%;}
+}
+.hero {
   position:relative;
+  min-height:720px;
+  display:flex;
+  align-items:center;
   overflow:hidden;
+  background:
+    linear-gradient(90deg,#080604f5 0%,#080604c9 35%,#08060430 70%,#08060410),
+    url('bar-couple.jpg') center center/cover no-repeat;
 }
-.hero:after{
-  content:"";
+.hero-copy {
+  position:relative;
+  z-index:3;
+  padding:55px 6%;
+  width:58%;
+}
+.brand {
+  max-width:440px;
+  text-align:center;
+  margin-bottom:35px;
+}
+.tiara {
+  width:270px;
+  max-width:90%;
+  margin:auto;
+  filter:drop-shadow(0 0 9px #f6d18d80);
+}
+.brand-name {
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  font-size:clamp(40px,5vw,70px);
+  line-height:1.2;
+  background:linear-gradient(#fff4d4,#d3ad62,#fff1c5);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+.brand-sub {
+  font-size:12px;
+  letter-spacing:7px;
+  color:#e4c58c;
+}
+.eyebrow {
+  font-family:'Playfair Display',serif;
+  color:#d8b879;
+  font-size:12px;
+  letter-spacing:4px;
+}
+h1 {
+  font-size:clamp(30px,3.6vw,55px);
+  font-weight:500;
+  line-height:1.65;
+  color:#ffedc7;
+  text-shadow:0 2px 20px #000;
+  margin:20px 0;
+}
+.hero p {
+  font-size:15px;
+  line-height:2.2;
+}
+.actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+  margin-top:28px;
+}
+.sparkles {
   position:absolute;
   inset:0;
   pointer-events:none;
-  background-image:
-    radial-gradient(circle at 15% 25%,#ffe5a9 0px,transparent 2px),
-    radial-gradient(circle at 45% 65%,#ffe5a9 0px,transparent 3px),
-    radial-gradient(circle at 75% 20%,#ffe5a9 0px,transparent 2px),
-    radial-gradient(circle at 90% 80%,#ffe5a9 0px,transparent 3px);
-  animation:sparkle 4s ease-in-out infinite alternate;
+  overflow:hidden;
+  z-index:2;
 }
-@keyframes sparkle{
-  from{opacity:.2;transform:translateY(5px)}
-  to{opacity:1;transform:translateY(-5px)}
+.spark {
+  position:absolute;
+  width:4px;
+  height:4px;
+  border-radius:50%;
+  background:#fff1bf;
+  box-shadow:0 0 12px 3px #dfb85b;
+  animation:twinkle 4s infinite alternate;
 }
-@media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important}
+@keyframes twinkle {
+  0% {opacity:.08;transform:translateY(10px) scale(.5);}
+  100% {opacity:1;transform:translateY(-18px) scale(1.4);}
+}
+.gold-wave {
+  position:absolute;
+  bottom:-35px;
+  left:-10%;
+  width:120%;
+  height:120px;
+  border-top:2px solid #e7c47d;
+  border-radius:50%;
+  box-shadow:0 -5px 30px #d7a34c70;
+  background:linear-gradient(180deg,#d4a54d15,transparent);
+  animation:wave 8s ease-in-out infinite alternate;
+  pointer-events:none;
+}
+@keyframes wave {
+  from {transform:rotate(-3deg) translateY(5px);}
+  to {transform:rotate(3deg) translateY(-8px);}
+}
+section {
+  padding:80px 6%;
+  position:relative;
+}
+.luxury {
+  background:radial-gradient(ellipse at top,#302311 0%,#10100f 45%,#080808 85%);
+}
+.heading {
+  text-align:center;
+  margin-bottom:45px;
+}
+.heading h2 {
+  color:#f0d5a0;
+  font-weight:500;
+  font-size:clamp(23px,3vw,36px);
+}
+.ornament {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+  color:#d8b879;
+  margin:20px auto;
+}
+.ornament:before,.ornament:after {
+  content:"";
+  width:90px;
+  height:1px;
+  background:linear-gradient(90deg,transparent,#d8b879,transparent);
+}
+.container {
+  max-width:1200px;
+  margin:auto;
+}
+.cards {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:24px;
+}
+.card {
+  border:1px solid #b39459;
+  background:linear-gradient(145deg,#211a13,#0a0a0a);
+  box-shadow:0 10px 40px #0009;
+  overflow:hidden;
+  transition:transform .4s,box-shadow .4s;
+}
+.card:hover {
+  transform:translateY(-6px);
+  box-shadow:0 0 30px #d8b87940;
+}
+.card-photo {
+  height:210px;
+  overflow:hidden;
+  position:relative;
+  border-bottom:1px solid #d8b879;
+}
+.card-photo img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.phone-display {
+  height:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:radial-gradient(#70532c,#100d09 70%);
+}
+.phone {
+  width:105px;
+  height:185px;
+  border:3px solid #c6a56a;
+  border-radius:18px;
+  background:#090909;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  color:#e4c58c;
+  transform:rotate(-10deg);
+  box-shadow:0 10px 30px #000;
+}
+.phone span {font-size:30px;}
+.phone em {
+  font-family:'Playfair Display',serif;
+  font-size:15px;
+}
+.card-body {padding:25px;}
+.card h3 {
+  color:#e9c989;
+  font-family:'Playfair Display',serif;
+  font-size:29px;
+  font-style:italic;
+  font-weight:500;
+  margin:10px 0;
+}
+.card p {
+  font-size:14px;
+  min-height:85px;
+}
+.card .btn {width:100%;}
+.campaign {
+  background:radial-gradient(ellipse at center,#30200e,#080808 80%);
+  text-align:center;
+  border-top:1px solid #8d713c;
+  border-bottom:1px solid #8d713c;
+}
+.campaign-frame {
+  border:1px solid #c5a364;
+  padding:40px 20px;
+  max-width:1050px;
+  margin:auto;
+  box-shadow:0 0 35px #d8b87920,inset 0 0 35px #d8b87910;
+}
+.big {
+  font-size:clamp(60px,10vw,110px);
+  font-family:'Playfair Display',serif;
+  color:#ffe5a9;
+  line-height:1.2;
+  text-shadow:0 0 25px #d8b87955;
+}
+.campaign h2 {
+  font-size:clamp(24px,4vw,40px);
+  color:#e9c989;
+  margin:10px;
+}
+.campaign img {
+  max-width:760px;
+  width:100%;
+  margin:30px auto;
+  border:1px solid #c5a364;
+}
+.note {
+  color:#c5b9a4;
+  font-size:12px;
+}
+.events {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+}
+.event {
+  border:1px solid #8d713c;
+  background:#14110d;
+  padding:18px;
+}
+.event img {
+  width:100%;
+  height:auto;
+}
+.event h3 {color:#e9c989;}
+.event p {font-size:14px;}
+.more-services {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+.service-item {
+  padding:25px;
+  border:1px solid #69532f;
+  background:#15120e;
+}
+.service-item h3 {
+  color:#e6c78d;
+  margin-top:0;
+}
+.contact {
+  text-align:center;
+  background:radial-gradient(#2b2113,#080808 75%);
+}
+footer {
+  text-align:center;
+  padding:40px 15px 80px;
+  border-top:1px solid #8d713c;
+  color:#b8a582;
+  font-size:12px;
+}
+.mobile-contact {
+  display:none;
+}
+@media(max-width:800px) {
+  header {padding:15px;}
+  .logo {font-size:24px;}
+  .logo small {font-size:8px;letter-spacing:3px;}
+  nav {gap:8px;}
+  nav>a:not(.btn) {display:none;}
+  nav .btn {padding:10px 15px;}
+  .hero {
+    min-height:750px;
+    align-items:flex-end;
+    background:
+      linear-gradient(0deg,#080604 0%,#080604d0 35%,#08060410 85%),
+      url('bar-couple.jpg') center top/cover no-repeat;
+  }
+  .hero-copy {
+    width:100%;
+    padding:30px 6% 70px;
+  }
+  .brand {margin:0 auto 20px;}
+  .tiara {width:190px;}
+  .brand-name {font-size:44px;}
+  .brand-sub {letter-spacing:4px;}
+  h1 {font-size:32px;}
+  .hero p {font-size:13px;}
+  .actions .btn {width:100%;}
+  section {padding:55px 5%;}
+  .cards,.events,.more-services {
+    grid-template-columns:1fr;
+  }
+  .card p {min-height:0;}
+  .mobile-contact {
+    display:block;
+    position:fixed;
+    bottom:10px;
+    left:5%;
+    width:90%;
+    z-index:10;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {animation:none!important;scroll-behavior:auto!important;}
 }
 </style>
-</style></head><body><header><a class="logo" href="#">Happy Tiara<small>TOKYO TERRACE</small></a><nav><a href="#services">サービス</a><a href="#events">イベント</a><a class="btn" href="https://tiara-match.takeshidolphin7.workers.dev/">Tiara Match</a></nav></header><main><div class="hero"><span class="spark" style="top:12%;left:43%">✦</span><span class="spark" style="top:26%;left:88%;animation-delay:1s">✧</span><span class="spark" style="top:76%;left:64%;animation-delay:2s">✦</span><span class="spark" style="top:8%;left:73%;animation-delay:3s">✧</span><div class="hero-copy"><div class="eyebrow">YOUR LOVE STORY BEGINS HERE</div><h1>出会いから、<br>運命へ。</h1><p>いつもの日常に、少しだけ特別な出会いを。<br>あなたらしい幸せへの第一歩を、ここから。</p><a class="btn" href="https://tiara-match.takeshidolphin7.workers.dev/">Tiara Match を見る</a><a class="btn outline" href="#services">婚活サービスを探す</a></div></div><section id="services"><div class="wrap"><div class="heading"><div class="eyebrow">FIND YOUR WAY</div><h2>あなたに合った、3つの出会い。</h2></div><div class="cards"><article class="card match"><div class="eyebrow">01 / ONLINE</div><h3>Tiara Match</h3><p>婚活マッチングアプリ。スマートフォンから、新しい出会いの可能性を。</p><a class="btn" href="https://tiara-match.takeshidolphin7.workers.dev/">アプリのご紹介 →</a></article><article class="card"><div class="eyebrow">02 / REAL EVENT</div><h3>Tiara Party</h3><p>婚活パーティー。お酒や会話を楽しみながら、自然な出会いを。</p><a class="btn" href="#events">イベントを見る →</a></article><article class="card"><div class="eyebrow">03 / COUNSELING</div><h3>Happy Tiara</h3><p>結婚相談所。あなたの希望やペースを大切に、結婚への一歩をサポート。</p><a class="btn" href="https://lin.ee/PsxcjV9">LINEで相談 →</a></article></div></div></section><section class="campaign"><div class="wrap split"><div><div class="eyebrow">SPECIAL CAMPAIGN</div><h2>新しい婚活スタイル</h2><p>お相手が見つかってから、入会を決める。</p><div class="big">100 <small style="font-size:28px">DAYS</small></div><h2>最大100日間 体験無料</h2><p class="note">※別途プロフィール作成費用5,500円がかかります。詳細はお問い合わせください。</p><a class="btn" href="https://lin.ee/PsxcjV9">無料体験について相談する</a></div><img src="campaign-100days.jpg" alt="100日間無料体験キャンペーン"></div></section><section id="events"><div class="wrap"><div class="heading"><div class="eyebrow">UPCOMING EVENTS</div><h2>出会いを楽しむイベント</h2></div><div class="events"><article class="event"><img src="weekly-party.jpg" alt="週末婚活パーティー"><h3>週末婚活パーティー</h3><a class="btn" href="https://lin.ee/PsxcjV9">開催情報・お申し込み</a></article><article class="event"><img src="christmas-party.jpg" alt="クリスマスシングルナイト"><h3>クリスマス シングルナイト</h3><a class="btn" href="https://lin.ee/PsxcjV9">開催情報・お申し込み</a></article></div></div></section><section><div class="wrap"><div class="heading"><div class="eyebrow">MORE POSSIBILITIES</div><h2>広がる出会いのかたち</h2></div><div class="cards"><article class="card"><h3>Fortune</h3><p>婚活占い（初回20分無料）</p></article><article class="card"><h3>Global</h3><p>海外駐在員向け婚活・ベトナム国際結婚</p></article><article class="card"><h3>Experience</h3><p>ダイビング婚活・趣味婚・友活・異業種交流会</p></article></div><p style="text-align:center;line-height:2">東京・大阪・福岡・佐賀・熊本・宮崎・長崎<br>開催状況はお問い合わせください。</p></div></section><section class="contact"><div class="eyebrow">LET'S TALK</div><h2>まずは、気軽にお話ししませんか。</h2><a class="btn" href="https://lin.ee/PsxcjV9">LINEで無料相談</a><a class="btn outline" href="https://www.instagram.com/happytiara20211/">Instagram</a><a class="btn outline" href="https://tiara-match.takeshidolphin7.workers.dev/">Tiara Match</a></section></main><footer>© Happy Tiara 東京テラス</footer><a class="mobile" href="https://lin.ee/PsxcjV9">LINEで気軽に相談する</a></body></html>
+</head>
+<body>
+
+<header>
+  <a href="#" class="logo">
+    Happy Tiara
+    <small>TOKYO TERRACE</small>
+  </a>
+  <nav>
+    <a href="#services">サービス</a>
+    <a href="#events">イベント</a>
+    <a href="#campaign">無料体験</a>
+    <a class="btn" href="https://tiara-match.takeshidolphin7.workers.dev/">Tiara Match →</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="sparkles" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <div class="brand">
+
+      <svg class="tiara" viewBox="0 0 400 155" xmlns="http://www.w3.org/2000/svg" aria-label="ゴールドとダイヤモンドのティアラ">
+        <defs>
+          <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#fff7d6"/>
+            <stop offset=".35" stop-color="#c59a4d"/>
+            <stop offset=".65" stop-color="#ffedb5"/>
+            <stop offset="1" stop-color="#98703a"/>
+          </linearGradient>
+          <radialGradient id="diamond">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset=".5" stop-color="#e4e6ed"/>
+            <stop offset="1" stop-color="#a3a5b1"/>
+          </radialGradient>
+          <g id="gem">
+            <path d="M0 -11 L8 0 L0 11 L-8 0 Z" fill="url(#diamond)" stroke="#f9df9f" stroke-width="1.6"/>
+            <path d="M0 -11 L0 11 M-8 0 H8" stroke="white" stroke-width=".7"/>
+          </g>
+          <g id="scroll" fill="none" stroke="url(#gold)" stroke-width="2.8">
+            <path d="M0 0 C-35 -8 -40 -42 -20 -44 C2 -46 6 -17 -12 -18 C-24 -18 -20 -32 -11 -30"/>
+            <path d="M0 0 C18 -25 12 -48 0 -55 C-12 -48 -18 -25 0 0"/>
+          </g>
+        </defs>
+        <g fill="none" stroke="url(#gold)" stroke-width="3">
+          <path d="M35 115 Q200 78 365 115"/>
+          <path d="M40 126 Q200 93 360 126"/>
+          <path d="M40 115 Q45 80 28 61 Q78 64 100 100"/>
+          <path d="M360 115 Q355 80 372 61 Q322 64 300 100"/>
+          <path d="M100 102 Q80 48 105 42 Q145 53 160 92"/>
+          <path d="M300 102 Q320 48 295 42 Q255 53 240 92"/>
+          <path d="M200 96 C145 68 162 29 200 8 C238 29 255 68 200 96"/>
+          <path d="M200 92 C180 67 180 40 200 25 C220 40 220 67 200 92"/>
+          <path d="M72 111 Q115 68 153 99 M328 111 Q285 68 247 99"/>
+        </g>
+        <use href="#scroll" transform="translate(155 98) rotate(-22)"/>
+        <use href="#scroll" transform="translate(245 98) scale(-1 1) rotate(-22)"/>
+        <use href="#scroll" transform="translate(83 110) scale(.7)"/>
+        <use href="#scroll" transform="translate(317 110) scale(-.7 .7)"/>
+        <use href="#gem" transform="translate(200 49) scale(1.9)"/>
+        <use href="#gem" transform="translate(200 9) scale(.8)"/>
+        <use href="#gem" transform="translate(105 42)"/>
+        <use href="#gem" transform="translate(295 42)"/>
+        <use href="#gem" transform="translate(28 61) scale(.65)"/>
+        <use href="#gem" transform="translate(372 61) scale(.65)"/>
+        <g fill="#fff5d7" stroke="#c9a260">
+          <circle cx="200" cy="95" r="5"/>
+          <circle cx="155" cy="100" r="4"/>
+          <circle cx="245" cy="100" r="4"/>
+          <circle cx="110" cy="107" r="4"/>
+          <circle cx="290" cy="107" r="4"/>
+          <circle cx="65" cy="115" r="3"/>
+          <circle cx="335" cy="115" r="3"/>
+          <circle cx="178" cy="114" r="3"/>
+          <circle cx="222" cy="114" r="3"/>
+          <circle cx="135" cy="119" r="3"/>
+          <circle cx="265" cy="119" r="3"/>
+        </g>
+      </svg>
+
+      <div class="brand-name">Happy Tiara</div>
+      <div class="brand-sub">TOKYO TERRACE</div>
+      <div class="eyebrow" style="margin-top:10px;font-size:9px;">PREMIUM MATCHMAKING SERVICE</div>
+    </div>
+
+    <h1>出会いから、<br>運命のパートナーへ。</h1>
+    <p>
+      大人のための、上質な出会いと結婚のステージ。<br>
+      あなたの本気の婚活を、私たちがサポートします。
+    </p>
+    <div class="actions">
+      <a class="btn" href="https://tiara-match.takeshidolphin7.workers.dev/">Tiara Matchを見る →</a>
+      <a class="btn outline" href="#services">婚活サービスを探す →</a>
+    </div>
+  </div>
+  <div class="gold-wave"></div>
+</section>
+
+<section id="services" class="luxury">
+  <div class="container">
+    <div class="heading">
+      <div class="eyebrow">FIND YOUR WAY</div>
+      <h2>あなたに合った、3つの出会いのカタチ。</h2>
+      <div class="ornament">◇</div>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="card-photo">
+          <div class="phone-display">
+            <div class="phone">
+              <span>♕</span>
+              <em>Tiara Match</em>
+            </div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="eyebrow">01 / ONLINE</div>
+          <h3>Tiara Match</h3>
+          <p>婚活マッチングアプリ。スマートフォンから、新しい出会いの可能性を。</p>
+          <a class="btn" href="https://tiara-match.takeshidolphin7.workers.dev/">アプリのご紹介 →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-photo">
+          <img src="bar-couple.jpg" alt="バーでの出会い">
+        </div>
+        <div class="card-body">
+          <div class="eyebrow">02 / REAL EVENT</div>
+          <h3>Tiara Party</h3>
+          <p>婚活パーティー・交流イベント。お酒や会話を楽しみながら、自然な出会いを。</p>
+          <a class="btn" href="#events">イベントを見る →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-photo">
+          <img src="campaign-100days.jpg" alt="結婚相談所の無料体験">
+        </div>
+        <div class="card-body">
+          <div class="eyebrow">03 / COUNSELING</div>
+          <h3>Happy Tiara</h3>
+          <p>結婚相談所。あなたの希望やペースを大切に、結婚への一歩をサポート。</p>
+          <a class="btn" href="https://lin.ee/PsxcjV9">LINEで相談 →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="campaign" class="campaign">
+  <div class="campaign-frame">
+    <div class="eyebrow">SPECIAL CAMPAIGN</div>
+    <h2>新しい婚活スタイル</h2>
+    <p>お相手が見つかってから、入会を決める。</p>
+    <div class="ornament">◇</div>
+    <div class="big">100<span style="font-size:30px;">日間</span></div>
+    <h2>最大100日間 体験無料</h2>
+    <img src="campaign-100days.jpg" alt="最大100日間無料体験キャンペーン" loading="lazy">
+    <p class="note">※別途プロフィール作成費用5,500円がかかります。</p>
+    <a class="btn" href="https://lin.ee/PsxcjV9">無料体験について相談する →</a>
+  </div>
+</section>
+
+<section id="events" class="luxury">
+  <div class="container">
+    <div class="heading">
+      <div class="eyebrow">UPCOMING EVENTS</div>
+      <h2>特別な出会いのひととき。</h2>
+      <div class="ornament">◇</div>
+    </div>
+    <div class="events">
+      <article class="event">
+        <img src="weekly-party.jpg" alt="婚活パーティー" loading="lazy">
+        <h3>週末婚活パーティー</h3>
+        <p>開催日程・参加条件・料金は最新のイベント案内をご確認ください。</p>
+        <a class="btn" href="https://lin.ee/PsxcjV9">参加について問い合わせる →</a>
+      </article>
+      <article class="event">
+        <img src="christmas-party.jpg" alt="クリスマスシングルナイト" loading="lazy">
+        <h3>Christmas Single Night</h3>
+        <p>クリスマスに、素敵な出会いを。開催詳細はLINEでお問い合わせください。</p>
+        <a class="btn" href="https://lin.ee/PsxcjV9">イベントのお問い合わせ →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="luxury">
+  <div class="container">
+    <div class="heading">
+      <div class="eyebrow">MORE POSSIBILITIES</div>
+      <h2>出会いの可能性を、もっと広く。</h2>
+      <div class="ornament">◇</div>
+    </div>
+    <div class="more-services">
+      <div class="service-item">
+        <h3>婚活占い</h3>
+        <p>初回20分無料。あなたの婚活についてご相談いただけます。</p>
+      </div>
+      <div class="service-item">
+        <h3>海外駐在員向け婚活</h3>
+        <p>海外で活躍する方の出会いと結婚をサポート。</p>
+      </div>
+      <div class="service-item">
+        <h3>ベトナム国際結婚</h3>
+        <p>国境を越えた新しい出会いのご相談。</p>
+      </div>
+      <div class="service-item">
+        <h3>スキューバダイビング婚活</h3>
+        <p>共通の趣味から始まる、自然な出会い。</p>
+      </div>
+      <div class="service-item">
+        <h3>友活・異業種交流会</h3>
+        <p>人とのつながりを広げる交流イベント。</p>
+      </div>
+      <div class="service-item">
+        <h3>全国の婚活イベント</h3>
+        <p>東京・大阪・福岡・佐賀・熊本・宮崎・長崎</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="eyebrow">YOUR NEXT CHAPTER</div>
+  <h2 style="color:#f1d5a0;font-size:32px;font-weight:500;">
+    あなたの幸せは、ここから。
+  </h2>
+  <div class="ornament">◇</div>
+  <p>まずはお気軽にご相談ください。</p>
+  <div class="actions" style="justify-content:center;">
+    <a class="btn" href="https://lin.ee/PsxcjV9">LINEで無料相談</a>
+    <a class="btn outline" href="https://tiara-match.takeshidolphin7.workers.dev/">Tiara Match</a>
+    <a class="btn outline" href="https://www.instagram.com/happytiara20211/">Instagram</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="logo">Happy Tiara<small>TOKYO TERRACE</small></div>
+  <p>Happy Tiara 東京テラス</p>
+  <p>© Happy Tiara Tokyo</p>
+</footer>
+
+<a class="btn mobile-contact" href="https://lin.ee/PsxcjV9">LINEで気軽に相談する →</a>
+
+<script>
+const area=document.querySelector('.sparkles');
+for(let i=0;i<65;i++){
+  const star=document.createElement('span');
+  star.className='spark';
+  star.style.left=Math.random()*100+'%';
+  star.style.top=Math.random()*100+'%';
+  star.style.animationDelay=Math.random()*6+'s';
+  star.style.animationDuration=(2+Math.random()*5)+'s';
+  const size=1+Math.random()*3;
+  star.style.width=size+'px';
+  star.style.height=size+'px';
+  area.appendChild(star);
+}
+</script>
+
+</body>
+</html>
